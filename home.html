@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylehome.css">
+    <title>genshin impact</title>
+</head>
+<body  class="home" onload="slider()">
+    
+    <div class="banner">
+        <div class="slider">
+            <img src="images/bg22.jpg" id="slideimg">
+        </div>
+        <div class="overlay">
+
+        </div>
+    </div>
+    <script>
+        var slideimg = document.getElementById("slideimg")
+        var images = new Array(
+            "images/bg3.jpg",
+            "images/bg4.jpg",
+            "images/bg5.jpg",
+            "images/top.jpg",
+            "images/bg6.jpg",
+            "images/bg22.jpg",
+        )
+        var len = images.length;
+        var i=0;
+        function slider(){
+            if(len-1<i){
+                i=0;
+            }
+            slideimg.src =images[i];
+            i++;
+            setTimeout('slider()',3000);
+        }
+    </script>
+        <div class="navbar">
+            <img src="images/logo.png" class="logo">
+        </div>
+        <nav>
+            <ul>
+             
+                <li><a href="home.html">Home</a></li>
+                <li><a href="">New area</a></li>
+                <li><a href="characters.html">New characters</a></li>
+                <li><a href="">Version information</a></li>
+                <li><a href="merchandise.php">merchandise</a></li>
+                <li><a href="features.html">Games features</a></li>
+                
+                <li><a href="">Other events</a></li>
+            </ul>
+        </nav>
+        <ul>
+            <li><a href="login.html" id="lg">Log in</a></li>
+        </ul>
+        
+    <section>
+    <div class="content">
+        
+    <h1>Version 3.2</h1>
+    <p>Special <img src="images/star.png" id="i"> Program</p> 
+    <img src="images/orgi.png" class="word">
+     <button class="b" role="button"><a class="a" href="https://genshin-impact.en.uptodown.com/windows/download">Download For PC</a></div></button>
+
+</div>
+</section>
+</body>
+</html>
