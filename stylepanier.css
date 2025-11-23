@@ -1,0 +1,294 @@
+
+body, html {
+  
+    margin: 0;
+    padding: 0;
+    background: url(images/bgss.jpeg) no-repeat center center fixed;
+    background-size: cover;
+  }
+  
+  .home {
+    min-height: 100%;   /* instead of 100vh */
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; /* keeps it in place */
+  }
+  
+  
+  
+ 
+  
+  .navbar, nav, #lg {
+    position: relative;
+    z-index: 10; /* ensures links are above overlay */
+  }
+  
+  .navbar{
+    width: 100%;
+    height: 15vh;
+    margin: auto;
+}
+  .logo{
+    width: 150px;
+    cursor: pointer;
+    top: 15px;
+    position: absolute;
+    left: 30px;
+    overflow: hidden;
+}
+nav{
+    justify-content: space-between;
+    top: 40px;
+    position: absolute;
+    left: 15%;
+    
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 0px 20px; 
+}
+li, a{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #edf0f1;
+    text-decoration: none;
+}
+nav li a{
+    transition: all 0.3s ease 0s;
+    padding-right: 5px;
+}
+
+nav li a:hover{
+    color: #0088a9;
+    border-right: 1px solid rgb(180, 142, 95);
+    transform: translate3d(0, 2px, 0);
+}
+.content{
+    position: absolute;
+    top: 100px;
+    left: 50px;
+    height: 500px;
+    width: 600px;
+    margin: 10px;
+    
+}
+.content h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 60px;
+    font-weight: 100px;
+    margin-top:24px ;
+    margin-bottom: 15px; 
+}
+.content h2{
+    font-family: monospace;
+    font-size: 40px;
+    margin-top:24px ;
+    margin-bottom: 15px;
+    color: #7b50a3b9;
+}
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    -webkit-text-stroke: 1px rgb(127, 45, 165);
+    color: transparent;
+    background-image: linear-gradient(rgb(160, 107, 183),rgb(66, 92, 178));
+    background-repeat: no-repeat;
+    -webkit-background-clip: text;
+    background-position: -550px 0;
+    text-shadow: 7px 8px 9px rgb(193, 203, 218);
+    border-bottom: 3px solid rgb(87, 71, 135);
+  
+    display: inline;
+    position: relative;
+    left: 60px;
+    top: 10px;
+    animation: backcolor 5s linear infinite alternate;
+    transition: border-bottom 2s ease-in-out;
+}
+@keyframes backcolor{
+    100%{
+        background-position: 0 0;
+    }
+}
+.bot{
+    left: 100px;
+}
+
+.do{
+    position: relative;
+    left: 35%;
+}
+
+
+
+
+
+
+
+
+#lg {
+    background-color: #d75df0;
+  border-radius: 100px;
+  box-shadow: #5E5DF0 0 10px 20px -10px;
+  color:  #FFFFFF;
+  cursor: pointer;
+  display: inline-block;
+  font-family: CerebriSans-Regular,-apple-system,system-ui,Roboto,sans-serif;
+  padding: 7px 20px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 250ms;
+  border: 0;
+  font-size: 16px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+#lg{
+    position: absolute;
+    top: 32px;
+    left: 1300px;
+}
+
+#lg:hover {
+  box-shadow: rgba(106, 44, 187, 0.35) 0 -25px 18px -14px inset,rgba(142, 67, 240, 0.25) 0 1px 2px,rgba(171, 141, 211, 0.25) 0 2px 4px,rgba(136, 119, 199, 0.25) 0 4px 8px,rgba(84, 5, 231, 0.25) 0 8px 16px,rgba(144, 138, 155, 0.25) 0 16px 32px;
+  transform: scale(1.05) rotate(-1deg);
+}
+h2 {
+    color: #333;
+    margin-bottom: 30px;
+  }
+
+  .cart-item {
+    display: flex;
+    align-items: center;
+    background: rgba(224, 215, 215, 0.228);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 900px;
+    
+  }
+
+  .cart-item img {
+    width: 100px;
+    height: auto;
+    border-radius: 8px;
+    margin-right: 20px;
+  }
+
+  .cart-info {
+    flex: 1;
+  }
+
+  .cart-info strong {
+    font-size: 1.2rem;
+    color: rgb(37, 35, 35);
+  }
+
+  .cart-info p {
+    margin: 5px 0;
+    color: rgb(71, 64, 64);
+  }
+
+  .delete-btn {
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+
+  .delete-btn:hover {
+    background: #c0392b;
+  }
+
+  .empty {
+    font-style: italic;
+    color: #888;
+  }
+.ycart{
+  margin-bottom: 50px;
+  
+}
+#vide{
+  color: #c0392b;
+  z-index: 10;
+  margin-left: 60px
+}
+
+
+
+
+
+.delete {
+  padding: 0.6em 2em;
+  border: none;
+  outline: none;
+  color: rgb(255, 255, 255);
+  background: #111;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border-radius: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.delete:before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #ff0000,
+    #ff7300,
+    #fffb00,
+    #48ff00,
+    #00ffd5,
+    #002bff,
+    #7a00ff,
+    #ff00c8,
+    #ff0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 400%;
+  z-index: -1;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  animation: glowingbtn 20s linear infinite;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+@keyframes glowingbtn {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.delete:after {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}

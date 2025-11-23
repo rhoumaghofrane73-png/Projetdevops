@@ -1,0 +1,317 @@
+.weapons{
+    position: relative;
+    height: 90vh;
+    width:99%;
+    background-image: url(images/bg1.jpg);
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    background-repeat: no-repeat;
+}
+.navbar{
+    width: 100%;
+    height: 15vh;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+.logo{
+    width: 130px;
+    cursor: pointer;
+    top: 18px;
+    position: absolute;
+    left: 40px;
+    overflow: hidden;
+}
+nav{
+    justify-content: space-between;
+    top: 20px;
+    position: absolute;
+    left: 10%;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 0px 20px;
+}
+li, a,button{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #edf0f1;
+    text-decoration: none;
+}
+nav li a{
+    transition: all 0.3s ease 0s;
+    padding-right: 5px;
+}
+nav li a:hover{
+    color: #b3a631e1;
+    border-right: 1px solid rgb(180, 142, 95)
+}
+.bot{
+    right: 10px;
+    position: absolute;
+    top: 25px;
+}
+#lg {
+    background-color: #d75df0;
+    border-radius: 100px;
+    box-shadow: #5E5DF0 0 10px 20px -10px;
+    color:  #FFFFFF;
+    cursor: pointer;
+    display: inline-block;
+    font-family: CerebriSans-Regular,-apple-system,system-ui,Roboto,sans-serif;
+    padding: 7px 20px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 250ms;
+    border: 0;
+    font-size: 16px;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+  }
+  #lg{
+      position: absolute;
+      top: 28px;
+      left: 1300px;
+  }
+  
+  #lg:hover {
+    box-shadow: rgba(106, 44, 187, 0.35) 0 -25px 18px -14px inset,rgba(142, 67, 240, 0.25) 0 1px 2px,rgba(171, 141, 211, 0.25) 0 2px 4px,rgba(136, 119, 199, 0.25) 0 4px 8px,rgba(84, 5, 231, 0.25) 0 8px 16px,rgba(144, 138, 155, 0.25) 0 16px 32px;
+    transform: scale(1.05) rotate(-1deg);
+  }
+  .characters{
+    position: absolute;
+    height: 100vh;
+    width:100%;
+    top: 0;
+    left: 0;
+    background-image: url(images/chbg.jpg);
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+    background-attachment: fixed;
+    scroll-snap-type: y proximity;
+  
+  }
+  .photo img{
+    width: 500px;
+    position: absolute;
+    height: 530px;
+    top: 60px;
+    right: 40px;
+    box-sizing: content-box;
+    cursor: pointer;
+    transition: transform 0.5;
+  }
+  .photo img:hover{
+    transform: translateY(-10px);
+    filter: drop-shadow(10px 10px 10px  wheat);
+  }
+#name{
+    position: absolute;
+    top: 120px;
+    left: 130px;
+    width: 370px;
+    height: 130px;
+}
+#herfl{
+    position: absolute;
+    top: 270px;
+    left: 130px;
+    width: 370px;
+    height: 10px;
+}
+.nadia p{
+    position: absolute;
+    top: 290px; 
+    left: 130px;
+    size: 40px;
+    font-family: fantasy;
+    color: aliceblue;
+    font-weight: bolder;
+}
+.naicons img{
+    position: relative;
+    top: 260px;
+    left: 90px;
+    float: left;
+    padding: 10px;
+    border: 2px solid whitesmoke;
+    border-radius: 10px;
+    margin: 10px;
+    padding-bottom: 30px;
+    cursor: pointer;
+    transition: transform 0.5;
+    
+}
+
+.naicons p{
+    position: relative;
+    top: 400px;
+    left: 0px;
+    float: left;
+    padding: 0px;
+    color: #edf0f1;
+    border-radius: 10px;
+    margin: -5px;
+    
+}
+.row::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+#iconsp{
+    padding: 30px;
+    padding-bottom: 5px;
+    margin-left: -30px;
+}
+#iconsp2{
+    margin-left: -40px;
+}
+#icon4{
+    position: absolute;
+    left: 500px;
+    top: 540px;
+}
+.naicons img:hover{
+    transform: translateY(-10px);
+    filter: drop-shadow(10px 10px 10px  wheat);
+  }
+  .naicons p:hover{
+    text-shadow: 3px 4px 8px whitesmoke;
+    text-decoration: underline white;
+    font-weight: bolder;
+}
+#icon1{
+    left: 20px;
+}
+
+.bofy{
+    margin: 0;
+}
+.laylaimg{
+    position: absolute;
+    height: 100vh;
+    width:100%;
+    top: 760px;
+    left: 0;
+    background-image: url(images/laylahd1.png);
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+    background-attachment: fixed;
+}
+.photo2 img{
+    width: 500px;
+    position: absolute;
+    height: 530px;
+    top: 60px;
+    right: 20px;
+    box-sizing: content-box;
+    cursor: pointer;
+    transition: transform 0.5;
+  }
+  .photo2 img:hover{
+    transform: translateY(-10px);
+    filter: drop-shadow(10px 10px 10px  rgb(73, 144, 185));
+  }
+  #name2{
+    position: absolute;
+    top: 80px;
+    left: 130px;
+    width: 370px;
+    height: 130px;
+  }
+  #herfl2{
+    position: absolute;
+    top: 230px;
+    left: 120px;
+    width: 370px;
+    height: 10px;
+  }
+ .layla p{
+    position: relative;
+    top: 270px;
+    left: 160px;
+    float: left;
+    padding: 0px;
+    color: #000000a9;
+    border-radius: 10px;
+    margin: -5px;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.layla p:hover{
+    color: #000000;
+}
+.layicons img{
+    position: relative;
+    top: 400px;
+    left: -280px;
+    float: left;
+    padding: 10px;
+    border: 2px solid rgb(94, 168, 211);
+    border-radius: 10px;
+    margin: 10px;
+    padding-bottom: 30px;
+    cursor: pointer;
+    transition: transform 0.5;
+}
+.row2::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.layicons p{
+    position: relative;
+    top: 546px;
+    left:-400px;
+    float: left;
+    padding: 0px;
+    color: #000000;
+    border-radius: 10px;
+    margin: -5px;
+    
+}
+#layi{
+    padding: 30px;
+    padding-bottom: 5px;
+    margin-left: -30px;
+}
+#laysp{
+    margin-left: -40px;
+}
+#icon44{
+    position: absolute;
+    left: 500px;
+    top: 546px;
+}
+.layicons img:hover{
+    transform: translateY(-10px);
+    filter: drop-shadow(10px 10px 10px  rgb(81, 162, 194));
+  }
+  .layicons p:hover{
+    text-shadow: 3px 4px 8px whitesmoke;
+    text-decoration: underline white;
+    font-weight: bolder;
+}
+#icon11{
+    left: -340px;
+}
+#icon22{
+    left: -370px;
+}
+#icon33{
+    left: -365px;
+}
